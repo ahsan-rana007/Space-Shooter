@@ -1,5 +1,7 @@
 # Space Shooter — Thunder Air Strike
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Space-Shooter/)**
+
 A vertical-scrolling shoot-'em-up built in Unity. Pilot your fighter through waves of enemy aircraft, dodge bullet patterns, upgrade your guns and take down multi-stage bosses.
 
 ## Gameplay / Features
